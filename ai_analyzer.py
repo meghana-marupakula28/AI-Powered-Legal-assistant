@@ -127,7 +127,7 @@ class LegalAIAnalyzer:
     "defendant_weaknesses": ["Disadvantages for defendant"],
     "similarity_to_reference_cases": "How similar is this to the reference cases",
     "precedent_value": "How helpful are the reference cases",
-    "verdict_prediction": "win or loss or draw",
+    "verdict_prediction": "Short prediction (e.g., 'Win for Defendant', 'Win for Plaintiff', 'Likely Settlement')",
     "confidence_level": "high/medium/low",
     "win_probability_plaintiff": 0-100,
     "win_probability_defendant": 0-100,

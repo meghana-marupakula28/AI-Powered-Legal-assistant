@@ -115,7 +115,10 @@ function displayAIAnalysis(aiData) {
     // Verdict Prediction
     if (analysis.verdict_prediction) {
         const verdict = analysis.verdict_prediction.toLowerCase();
-        const verdictClass = verdict === 'win' ? 'verdict-win' : verdict === 'loss' ? 'verdict-loss' : 'verdict-draw';
+        let verdictClass = 'verdict-draw';
+        if (verdict.includes('plaintiff') && verdict.includes('win')) verdictClass = 'verdict-win';
+        if (verdict.includes('defendant') && verdict.includes('win')) verdictClass = 'verdict-draw'; // Match amber color in image
+        if (verdict.includes('loss')) verdictClass = 'verdict-loss';
         const confidence = analysis.confidence_level || 'medium';
 
         html += `
